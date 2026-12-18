@@ -1,0 +1,111 @@
+button{
+  border: none;
+  cursor: pointer;
+  display: inline-flex; 
+  align-items: center; 
+  justify-content: center;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+.btn-general{
+ background: transparent;
+ padding: 0;
+ fill: #b1b1b1;
+ margin: auto .51rem;
+}
+
+.btn-spotify{
+  width: 42px; 
+  height: 42px;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+}
+
+.btn-home, .btn-pildora{
+  width: 46px; 
+  height: 46px;
+  border-radius: 50%;
+  background-color: #1f1f1f; /**/
+  padding: 0;
+  color: #b1b1b1;
+}
+
+.op-cerrar, .op-listas, .op-deSpotify, .op-tuyas{
+  border: none;
+  border-radius: 9999px; 
+  padding: .54rem;
+  color: #b1b1b1;
+  width: auto;
+  width: 3.9rem;
+  height: 2.1rem;
+  margin: auto .5rem auto auto;
+}
+
+.op-cerrar{
+  width: 2rem;
+  height: 2rem;
+}
+
+.op-deSpotify{
+  width: 6rem;
+}
+
+.op-lupa{
+  color: #b3b3b3;
+  background: transparent;
+}
+
+.barra-bsqd{
+  height: 24px;
+  border: 32rem;
+  background-color: #1f1f1f;
+  color: #b3b3b3;
+  padding: 0 16px; 
+  gap: 12px;
+
+  .input-bsqd{
+    background: transparent;
+    border: none;
+    outline: none; 
+    color: #ffffff;
+    font-size: 1.2rem;
+  }
+}
+
+.btn-premium{
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 500px;
+  padding: 8px 16px;
+  font-size: 14px;
+  margin: .3rem;
+}
+
+.btn-instalar{
+  background: transparent; /**/
+  padding: 0;
+  color: #b1b1b1;
+  margin: .3rem;
+}
+
+.btn-crear{
+    width: 94px;
+    height: 36px;
+    border-radius: 500px;
+
+    svg{
+      margin: auto .3rem auto .1rem;
+    }
+}
+
+.btn-play{
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  border: none;
+  background-color: #1db954;
+  cursor: pointer;
+  fill: #000000; 
+}
