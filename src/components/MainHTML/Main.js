@@ -17,7 +17,9 @@ export default class Main extends Component{
         super(props)
     }
 */
-
+    componentDidMount(){
+        console.log("Componente Montado [desde Main.js]")
+    }
     render(){
         return(
             <main className="Main">
