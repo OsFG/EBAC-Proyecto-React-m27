@@ -14,7 +14,8 @@ export default class Songs extends Component{
                 <img src={this.props.pathImg} />
                 <div className="datos-cancion">
                     <h5> {this.props.titulo} </h5>
-                    <p> {this.props.autorPlaylist} </p>
+                    <p>{this.props.artista}</p>
+                    <p>{this.props.album}</p>
                     {this.props.children}
                 </div>
             </article>

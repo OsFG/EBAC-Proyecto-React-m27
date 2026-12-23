@@ -55,20 +55,30 @@ export default class Main extends Component{
 
                     </div>
                     <Area clase="song-area">
-                        <Songs pathImg={portada1} titulo="Noches de neón" autorPlaylist="Oscar Fano"></Songs>
+                        <Songs pathImg={portada1} titulo="Noches de neón">
+                            <p className="autor-Playlist">Oscar Fano</p>
+                        </Songs>
                     </Area>
                     <Area clase="song-area">
-                        <Songs pathImg={bannerAlter} titulo="Noches de neón" autorPlaylist="Oscar Fano"></Songs>
+                        <Songs pathImg={bannerAlter} titulo="Noches de neón">
+                            <p className="autor-Playlist">Oscar Fano</p>
+                        </Songs>
                     </Area>
                     <Area clase="song-area">
-                        <Songs pathImg={portada3} titulo="Noches de neón" autorPlaylist="Recomendación de Spotify"></Songs>
+                        <Songs pathImg={portada3} titulo="Noches de neón">
+                            <p className="autor-Playlist">Recomendación de Spotify</p>
+                        </Songs>
                     </Area>
                     
                     <Area clase="song-area">
-                    <Songs pathImg={bannerAlter} titulo="Noches de neón" autorPlaylist="Oscar Fano"></Songs>
+                        <Songs pathImg={bannerAlter} titulo="Noches de neón">
+                            <p className="autor-Playlist">Oscar Fano</p>
+                        </Songs>
                     </Area>
                     <Area clase="song-area">
-                        <Songs pathImg={portada2} titulo="Noches de neón" autorPlaylist="Oscar Fano"></Songs>
+                        <Songs pathImg={portada2} titulo="Noches de neón">
+                            <p className="autor-Playlist">Oscar Fano</p>
+                        </Songs>
                     </Area>
 
                 </Lateral>

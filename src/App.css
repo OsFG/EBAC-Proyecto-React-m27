@@ -27,7 +27,7 @@ html, body{
   gap: 1rem;
 }
 
-.duracion-song{
+.artista, .album, .duracion-song{
   color: #fefefe;
 }
 
@@ -36,11 +36,16 @@ html, body{
   gap: 5rem;
   margin: .5rem .3rem .1rem 1rem;
   justify-content: space-between;
+
+  .titulo-app{
+    color: #fefefe;
+  }
 }
 
 .hdr__menu--1{
   display: flex;
   align-items: center;
+  gap: 3rem;
 }
 
 .hdr__menu--2{

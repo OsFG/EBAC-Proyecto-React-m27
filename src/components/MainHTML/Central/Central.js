@@ -47,7 +47,7 @@ export default class Central extends Component{
                     <ul className="area-canciones__list">
                         <li>
                             <Area clase="song-area">
-                                <Songs pathImg={bannerAlter} titulo="Noches de neón" autorPlaylist="Oscar Fano">
+                                <Songs pathImg={bannerAlter} titulo="Somethinggreater" artista="Parcels" album="Day/Night">
                                     <p className="duracion-song">3:24</p>
                                 </Songs>
                             </Area>
@@ -55,7 +55,7 @@ export default class Central extends Component{
                         </li>
                         <li>
                             <Area clase="song-area">
-                                <Songs pathImg={portada2} titulo="Noches de neón" autorPlaylist="Oscar Fano">
+                                <Songs pathImg={portada2} titulo="Aún estás en mis sueños" artista="Rata Blanca" album="Day/Rata Blanca">
                                     <p className="duracion-song">2:56</p>
                                 </Songs>
                             </Area>
@@ -64,7 +64,7 @@ export default class Central extends Component{
 
                         <li>
                             <Area clase="song-area">
-                                <Songs pathImg={portada1} titulo="Noches de neón" autorPlaylist="Oscar Fano">
+                                <Songs pathImg={portada1} titulo="Noches de neón" artista="Álbum Desconocido" album="Day/Rata Blanca">
                                     <p className="duracion-song">5:01</p>
                                 </Songs>
                             </Area>
@@ -72,7 +72,7 @@ export default class Central extends Component{
                         </li>
                         <li>
                             <Area clase="song-area">
-                                <Songs pathImg={portada2} titulo="Noches de neón" autorPlaylist="Oscar Fano">
+                                <Songs pathImg={portada2} titulo="Noches de neón" artista="Álbum Desconocido" album="Day/Rata Blanca">
                                     <p className="duracion-song">4:12</p>
                                 </Songs>
                             </Area>
